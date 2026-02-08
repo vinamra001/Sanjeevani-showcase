@@ -20,6 +20,8 @@ Sanjeevani is a comprehensive mobile health platform that provides personalized 
 - **Cross-Platform Experience:** Built with **React Native** to ensure a seamless experience on both Android and iOS devices.
 
 ---
+## System Architecture
+![System Architecture](https://github.com/user-attachments/assets/f1a374e5-1d79-4220-bb18-413b8dd1078a)
 
 ## 🛠️ My Role: Backend & Logic Engineering
 While this was a team effort to build a full-fledged mobile app, I served as the **Backend Lead**, responsible for the "brain" of the application.
